@@ -121,3 +121,4 @@ footer {
 .courses > h2, .courses > p { grid-column: 1 / -1; margin: 0; }
 body { overflow-wrap: anywhere; }
 .hero img { max-height: 290px; object-fit: cover; }
+.menu a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
